@@ -1,7 +1,7 @@
 :HL["/_next/static/media/65458149c0216615-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
-:HL["/_next/static/css/13042d010526e540.css","style"]
+:HL["/_next/static/css/c038eeb114644d4b.css","style"]
 :HL["/campaign/article/cover.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"privacy-and-enforcement","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"updates","h":96,"c":"$Q2"}]]
-0:{"b":"cfWbeVyeckiDPzQAjE-qo","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dFGx7BCQrLwRQmqsU-Kk3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
